@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HEP Game</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; max-width: 900px; line-height: 1.45; }
+    code { background: #f4f4f4; padding: 0.1rem 0.3rem; border-radius: 4px; }
+    .card { border: 1px solid #ddd; border-radius: 8px; padding: 1rem; margin-bottom: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>HEP Game Online</h1>
+  <p>This project is now runnable as a web service with a seeded case database and API endpoints.</p>
+
+  <div class="card">
+    <h2>Implemented roadmap items</h2>
+    <ul>
+      <li>Minimal schema: cases, history, exam findings, diagnosis, scoring rules, tags, reviews, telemetry.</li>
+      <li>Seeded curated cases (de-identified examples).</li>
+      <li>Review workflow endpoint to approve/publish cases.</li>
+      <li>Telemetry ingestion endpoint.</li>
+      <li>Adaptive recommendations from missed-clue telemetry.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Future ideas already prototyped</h2>
+    <ul>
+      <li>Case similarity: <code>GET /api/similar/{case_id}</code></li>
+      <li>Adaptive sequencing: <code>GET /api/recommendations/{learner_id}</code></li>
+      <li>Explainable scoring: <code>GET /api/explain-score/{case_id}?action=...</code></li>
+      <li>FHIR mapping demo: <code>GET /api/fhir/case/{case_id}</code></li>
+      <li>Bias monitoring: telemetry table and extendable tags for representation analytics.</li>
+    </ul>
+  </div>
+
+  <p>Quick test: <a href="/api/cases">/api/cases</a></p>
+</body>
+</html>
